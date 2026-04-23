@@ -8,11 +8,10 @@
 <h2>Click the button to play sound</h2>
 
 <button onclick="playSound()">Play</button>
-
 <audio id="myAudio">
-    <source src="finntastico-among-us-sound-157106.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
+  <source src="https://krushnachacharya1212-stack.github.io/Play-music-/finntastico-among-us-sound-157106.mp3" type="audio/mpeg">
 </audio>
+
 
 <script>
 function playSound() {
